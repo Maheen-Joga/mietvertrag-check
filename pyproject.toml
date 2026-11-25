@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mietvertrag-check"
+version = "0.1.0"
+description = "Flag clauses in German rental contracts (Mietvertrag) that courts hold invalid: renovation, deposit, small repairs, notice, pets. Explains each in English or German with the BGH ruling. Also a Claude skill."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Maheen Joga" }]
+keywords = ["mietvertrag", "mietrecht", "germany", "tenant", "lease", "rental-contract", "bgh", "claude-skill"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["mietcheck"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
