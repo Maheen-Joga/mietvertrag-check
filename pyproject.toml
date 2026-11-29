@@ -16,8 +16,14 @@ dependencies = []
 [project.optional-dependencies]
 dev = ["pytest>=8"]
 
+[project.scripts]
+mietvertrag-check = "mietcheck.cli:main"
+
 [tool.setuptools]
 packages = ["mietcheck"]
+
+[tool.setuptools.package-data]
+mietcheck = ["example_contract.txt"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
